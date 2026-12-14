@@ -1,0 +1,25 @@
+name: gorev_takip
+description: "Flutter eğitimi kapsamında geliştirilen Türkçe görev takip uygulaması (Mini Katalog projesi yapısı temel alınmıştır)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+# Eğitim kuralı: material.dart dışında ekstra paket kullanılmaz.
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  # Asset yönetimi: JSON veri dosyası ve görseller
+  assets:
+    - assets/data/
+    - assets/images/

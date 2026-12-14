@@ -1,0 +1,166 @@
+{
+  "_aciklama": "Eğitim amaçlı JSON simülasyonu. 'gun_farki' bugüne göre gün sayısıdır (0 = bugün, 1 = yarın, -1 = dün). Uygulama hangi gün açılırsa açılsın örnek görevler güncel görünür.",
+  "gorevler": [
+    {
+      "id": "1",
+      "baslik": "Su iç (2 litre)",
+      "aciklama": "Gün boyunca en az 8 bardak su içmeyi unutma.",
+      "kategori": "saglik",
+      "oncelik": "orta",
+      "gun_farki": 0,
+      "tamamlandi": true,
+      "etiketler": ["alışkanlık"]
+    },
+    {
+      "id": "2",
+      "baslik": "30 dakika egzersiz",
+      "aciklama": "Isınma, esneme ve kısa bir kardiyo antrenmanı.",
+      "kategori": "spor",
+      "oncelik": "yuksek",
+      "gun_farki": 0,
+      "saat": "08:00",
+      "tamamlandi": true,
+      "alt_gorevler": [
+        { "baslik": "Isınma (5 dk)", "tamamlandi": true },
+        { "baslik": "Kardiyo (20 dk)", "tamamlandi": true },
+        { "baslik": "Esneme (5 dk)", "tamamlandi": true }
+      ],
+      "etiketler": ["sabah", "alışkanlık"]
+    },
+    {
+      "id": "3",
+      "baslik": "Akşam yürüyüşü",
+      "aciklama": "Sahil yolunda 30 dakikalık tempolu yürüyüş.",
+      "kategori": "spor",
+      "oncelik": "orta",
+      "gun_farki": 0,
+      "saat": "20:00",
+      "tamamlandi": false,
+      "etiketler": ["akşam"]
+    },
+    {
+      "id": "4",
+      "baslik": "Pazar araştırması raporunu incele",
+      "aciklama": "Araştırma raporunu oku ve gerekli düzeltmeleri listele.",
+      "kategori": "is",
+      "oncelik": "yuksek",
+      "gun_farki": 0,
+      "saat": "14:00",
+      "tamamlandi": false,
+      "alt_gorevler": [
+        { "baslik": "Raporu indir", "tamamlandi": true },
+        { "baslik": "İlk okuma", "tamamlandi": true },
+        { "baslik": "Düzeltme listesini hazırla", "tamamlandi": false }
+      ],
+      "etiketler": ["rapor", "toplantı"]
+    },
+    {
+      "id": "5",
+      "baslik": "Flutter ödevini bitir",
+      "aciklama": "GridView ve Navigator konularını tekrar et, projeyi GitHub'a yükle.",
+      "kategori": "egitim",
+      "oncelik": "yuksek",
+      "gun_farki": 0,
+      "saat": "17:30",
+      "tamamlandi": false,
+      "alt_gorevler": [
+        { "baslik": "README dosyasını yaz", "tamamlandi": false },
+        { "baslik": "Ekran görüntülerini al", "tamamlandi": false },
+        { "baslik": "Repository'yi public yap", "tamamlandi": false }
+      ],
+      "etiketler": ["flutter", "ödev"]
+    },
+    {
+      "id": "6",
+      "baslik": "Annemi ara",
+      "aciklama": "Hal hatır sor, hafta sonu planını konuş.",
+      "kategori": "kisisel",
+      "oncelik": "dusuk",
+      "gun_farki": 0,
+      "tamamlandi": false
+    },
+    {
+      "id": "7",
+      "baslik": "Market alışverişi",
+      "aciklama": "Haftalık temel ihtiyaçlar.",
+      "kategori": "alisveris",
+      "oncelik": "orta",
+      "gun_farki": 1,
+      "saat": "18:00",
+      "tamamlandi": false,
+      "alt_gorevler": [
+        { "baslik": "Süt ve yumurta", "tamamlandi": false },
+        { "baslik": "Meyve ve sebze", "tamamlandi": false },
+        { "baslik": "Ekmek", "tamamlandi": false }
+      ]
+    },
+    {
+      "id": "8",
+      "baslik": "Haftalık toplantı sunumu",
+      "aciklama": "Pazartesi toplantısı için slaytları gözden geçir.",
+      "kategori": "is",
+      "oncelik": "orta",
+      "gun_farki": 1,
+      "saat": "10:00",
+      "tamamlandi": false,
+      "etiketler": ["toplantı"]
+    },
+    {
+      "id": "9",
+      "baslik": "Diş hekimi randevusu",
+      "aciklama": "Rutin kontrol, saat 11:00'de klinikte ol.",
+      "kategori": "saglik",
+      "oncelik": "yuksek",
+      "gun_farki": 2,
+      "saat": "11:00",
+      "tamamlandi": false
+    },
+    {
+      "id": "10",
+      "baslik": "Doğum günü hediyesi al",
+      "aciklama": "Zeynep için özel bir hediye bul.",
+      "kategori": "alisveris",
+      "oncelik": "orta",
+      "gun_farki": 3,
+      "tamamlandi": false,
+      "etiketler": ["hediye"]
+    },
+    {
+      "id": "11",
+      "baslik": "20 sayfa kitap oku",
+      "aciklama": "\"Atomik Alışkanlıklar\" kitabına devam et.",
+      "kategori": "egitim",
+      "oncelik": "dusuk",
+      "gun_farki": 1,
+      "saat": "22:00",
+      "tamamlandi": false,
+      "etiketler": ["kitap", "alışkanlık"]
+    },
+    {
+      "id": "12",
+      "baslik": "Bütçe kontrolü",
+      "aciklama": "Aylık harcamaları gözden geçir ve tabloyu güncelle.",
+      "kategori": "kisisel",
+      "oncelik": "orta",
+      "gun_farki": 4,
+      "tamamlandi": false
+    },
+    {
+      "id": "13",
+      "baslik": "Yoga dersi",
+      "kategori": "spor",
+      "oncelik": "dusuk",
+      "gun_farki": -1,
+      "saat": "19:00",
+      "tamamlandi": true
+    },
+    {
+      "id": "14",
+      "baslik": "E-postaları yanıtla",
+      "kategori": "is",
+      "oncelik": "dusuk",
+      "gun_farki": -1,
+      "tamamlandi": true
+    }
+  ]
+}
