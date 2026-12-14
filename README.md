@@ -1,5 +1,7 @@
 # Görev Takip – Flutter Mini Uygulama
 
+**GitHub Repository:** https://github.com/UmmuGulsumSima/gorev_takip
+
 Flutter eğitim haftası kapsamında geliştirilen, **tamamen Türkçe** arayüze sahip bir günlük görev takip uygulaması.
 Eğitim yönergesindeki **Mini Katalog Uygulaması** örnek projesinin yapısı temel alınmıştır: ürünlerin yerini görevler, ürün kategorilerinin yerini görev kategorileri, sepete ekleme işleminin yerini görevi tamamlama işlemi almıştır.
 
@@ -31,7 +33,7 @@ Kullanıcı günün görevlerini ilerleme kartı ile takip eder, görevleri kate
    ```
 2. Depoyu klonlayın ve klasöre girin:
    ```bash
-   git clone https://github.com/<kullanici-adiniz>/gorev_takip.git
+   git clone https://github.com/UmmuGulsumSima/gorev_takip.git
    cd gorev_takip
    ```
 3. (Yalnızca `android/` ve `ios/` klasörleri yoksa) platform dosyalarını oluşturun. Bu komut `lib/` altındaki mevcut dosyaları değiştirmez:
